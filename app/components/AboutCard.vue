@@ -23,7 +23,7 @@ const techs: Tech[] = [
   { label: 'LiveKit', icon: 'simple-icons:livekit' },
   { label: 'Docker', icon: 'logos:docker-icon' },
   { label: 'Coolify', icon: 'simple-icons:coolify' },
-  { label: 'Traefik', icon: 'logos:traefik' },
+  { label: 'Traefik', icon: 'simple-icons:traefikproxy' },
   { label: 'PostgreSQL', icon: 'logos:postgresql' },
   { label: 'Redis', icon: 'logos:redis' },
   { label: 'Convex', icon: 'simple-icons:convex' },
@@ -94,7 +94,7 @@ const techs: Tech[] = [
         />
         <UButton
           :to="localePath('/projects')"
-          icon="mynaui:layers" label="Projects" size="lg" variant="outline" color="neutral"
+          icon="mynaui:layers-three" label="Projects" size="lg" variant="outline" color="neutral"
         />
         <UButton
           :to="localePath('/blog')"
